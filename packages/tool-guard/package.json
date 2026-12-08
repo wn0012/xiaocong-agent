@@ -1,0 +1,11 @@
+{
+  "name": "xiaocong-guard",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "工具隔离：restrict（注册期隐藏）+ guard（执行期拒绝）两层；白名单运行时探测求交集，零依赖。",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test/run-tests.mjs"
+  }
+}

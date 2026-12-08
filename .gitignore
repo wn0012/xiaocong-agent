@@ -1,0 +1,42 @@
+# Dependencies & build outputs
+node_modules/
+bin/
+obj/
+build/
+dist/
+*.exe
+*.apk
+*.aab
+*.class
+*.dex
+
+# Secrets, keys, certificates & local credentials
+secrets/
+*.jks
+*.keystore
+*.key
+*.pem
+*.p12
+.env
+.env.*
+*secret*.json
+*cookie*
+
+# Runtime state, databases & caches
+*.db
+*.db-wal
+*.db-shm
+*.sqlite*
+data/
+logs/
+backup/
+audio-cache/
+voice-cache/
+state.json
+relations.json
+owner-outreach.json
+runtime-config.json
+message-cache.json
+*.bak*
+*.log
+*.tmp

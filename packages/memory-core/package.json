@@ -1,0 +1,9 @@
+{
+  "name": "xiaocong-core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "index.js",
+  "exports": { ".": "./index.js" },
+  "description": "记忆 / 状态 / 人格 三模块的 DSH 服务端插件（纯 ESM，零依赖，无需构建）"
+}

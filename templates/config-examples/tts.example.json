@@ -1,0 +1,14 @@
+{
+  "fish": {
+    "apiKey": "YOUR_FISH_AUDIO_API_KEY",
+    "model": "s3-pro",
+    "voiceId": "YOUR_FISH_VOICE_ID"
+  },
+  "minimax": {
+    "apiKey": "YOUR_MINIMAX_API_KEY",
+    "groupId": "YOUR_MINIMAX_GROUP_ID",
+    "model": "speech-2.8-hd",
+    "voiceId": "YOUR_MINIMAX_VOICE_ID"
+  },
+  "activeProvider": "fish"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "xiaocong-state",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "小丛状态层纯内核（S1a）：数值状态 + 时间演化 + 事件注入 + 缓冲合并 + 事件日志/快照恢复 + 时钟防护。不部署。",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test/run-tests.mjs",
+    "replay": "node scripts/replay-24h.mjs"
+  }
+}

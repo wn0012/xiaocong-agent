@@ -1,0 +1,10 @@
+{
+  "host": "127.0.0.1",
+  "port": 3098,
+  "hubToken": "YOUR_HUB_SHARED_TOKEN",
+  "dshBaseUrl": "http://127.0.0.1:3080",
+  "dshToken": "YOUR_DSH_API_TOKEN",
+  "desktopGrabberUrl": "http://127.0.0.1:3099",
+  "memoryDbPath": "C:\\xiaocong\\memory\\memory.db",
+  "ownerName": "主人"
+}

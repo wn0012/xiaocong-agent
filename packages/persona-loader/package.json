@@ -1,0 +1,8 @@
+{
+  "name": "xiaocong-persona",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "index.js",
+  "description": "Inject the persona file into the DSH system prompt (system role), with file re-read on every assemble."
+}

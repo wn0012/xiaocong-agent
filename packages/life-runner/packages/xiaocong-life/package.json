@@ -1,0 +1,13 @@
+{
+  "name": "xiaocong-life",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "小丛生活进程与连续心跳调度（S1b）：时间/星期几感知、连续心跳曲线、自然语言体感投影、采样日志与事件归档、单实例常驻宿主与本地 HTTP IPC。",
+  "main": "index.js",
+  "scripts": {
+    "start": "node bin/life-runner.mjs",
+    "test": "node test/run-tests.mjs",
+    "replay": "node scripts/replay-24h.mjs"
+  }
+}

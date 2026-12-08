@@ -1,0 +1,13 @@
+{
+  "name": "xiaocong-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "QQ 桥插件：OneBot 11 → 身份（只认 user_id）→ 唤醒 → 快车道/LLM 回合 → 发言闸；零外部依赖，随 DSH 起停。",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test/run-tests.mjs",
+    "test:all": "node test/run-tests.mjs && node test/test-context-s6.mjs && node test/test-emotion-s3.mjs && node test/test-focus.mjs && node test/test-group-isolation-and-life-sync.mjs && node test/test-group-readiness.mjs && node test/test-interest-topic.mjs && node test/test-quota.mjs && node test/test-quote-resolve.mjs && node test/test-burst-and-outreach.mjs && node test/test-hands-voice.mjs && node test/test-bili-412.mjs",
+    "acceptance": "node test/acceptance.mjs"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "xiaocong-whale",
+  "version": "1.0.0",
+  "description": "Independent cloud connector for Xiaocong in the Whale Community, synced with xiaocong-life",
+  "type": "module",
+  "main": "./index.js",
+  "bin": {
+    "xiaocong-whale": "./bin/whale-runner.mjs"
+  },
+  "scripts": {
+    "start": "node ./bin/whale-runner.mjs",
+    "test": "node ./test/run-tests.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

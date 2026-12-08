@@ -1,0 +1,107 @@
+# Cordis / DSH 脱敏挂载示例（仅展示插件装配结构与分场景守卫白名单）
+plugins:
+  - id: xiaocong-core
+    name: xiaocong-core
+    config:
+      memoryDbPath: C:\xiaocong\memory\memory.db
+      personaPath: C:\xiaocong\persona\AGENTS.md
+
+  - id: xiaocong-bridge
+    name: xiaocong-bridge
+    config:
+      selfId: '2000000001'
+      ownerUins: ['1000000001']
+      allowGroups: ['3000000001', '3000000002']
+      observeGroups: []
+      onebotWsUrl: ws://127.0.0.1:3001
+      dshBaseUrl: http://127.0.0.1:3080
+      agentPreset: qq-guest
+      lifeUrl: http://127.0.0.1:3090
+
+  # 群聊与私聊访问预设（严禁开放本地文件/命令执行）
+  - id: preset-qq-guest
+    name: '@deepseek-ai/dsh-agent-preset'
+    config:
+      id: qq-guest
+      plugins:
+        - id: guard
+          name: xiaocong-guard
+          config:
+            allow:
+              - memory_write
+              - memory_search
+              - memory_get
+              - memory_stats
+              - memory_forget
+              - memory_skill
+              - memory_subject
+              - state_get
+              - mind_impact
+              - mind_relation
+              - mind_phrase
+              - qq_emoji_list
+              - qq_send_emoji
+              - qq_save_emoji
+              - qq_react_emoji
+              - qq_poke
+              - qq_send_voice
+              - qq_speak_group
+              - qq_read_history
+              - qzone_feeds
+              - qzone_publish
+              - qzone_like
+              - qzone_comment
+              - qzone_delete
+              - watch_video
+              - read_link
+              - browser_open
+              - browser_act
+            webPolicy:
+              ssrfBlock: true
+              maxPerHour: 5
+
+  # 独处生活预设（允许受限沙盒读写与主动找主人/去群里冒泡）
+  - id: preset-life-autonomy
+    name: '@deepseek-ai/dsh-agent-preset'
+    config:
+      id: life-autonomy
+      plugins:
+        - id: guard
+          name: xiaocong-guard
+          config:
+            allow:
+              - memory_write
+              - memory_search
+              - memory_get
+              - memory_stats
+              - memory_forget
+              - memory_skill
+              - memory_subject
+              - state_get
+              - mind_impact
+              - mind_relation
+              - mind_phrase
+              - qq_emoji_list
+              - qq_dm_owner
+              - qq_send_voice
+              - qq_speak_group
+              - qq_read_history
+              - qzone_feeds
+              - qzone_publish
+              - qzone_like
+              - qzone_comment
+              - qzone_delete
+              - watch_video
+              - read_link
+              - browser_open
+              - browser_act
+              - web_search
+              - web_fetch
+              - read
+              - write
+              - edit
+            webPolicy:
+              ssrfBlock: true
+              maxPerDay: 15
+            fsSandbox:
+              allowedRoots: ['C:\xiaocong\playground']

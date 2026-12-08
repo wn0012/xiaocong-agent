@@ -1,0 +1,11 @@
+{
+  "name": "xiaocong-hub",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "小丛第四步统一设备与媒体网关（Tailscale 内网 WS + 反向看屏 + 可插拔流式情感 TTS）",
+  "scripts": {
+    "start": "node bin/hub-server.mjs",
+    "test": "node test/run-tests.mjs"
+  }
+}
